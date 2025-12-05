@@ -12,18 +12,18 @@ FlowSensor Sensor(type, SENSOR);
 unsigned long timebefore = 0;
 
 // Konfigurasi WiFi
-const char* ssid = "TAHU BAKSO BU PUDJI";
-const char* password = "opticruise";
+const char* ssid = "****";
+const char* password = "****";
 
 // Konfigurasi MQTT
-const char* mqtt_server = "broker.hivemq.com";
-const int mqtt_port = 1883;
-const char* mqtt_topic_control = "smartwater/control";
-const char* mqtt_topic_params = "smartwater/params";
-const char* mqtt_client_id = "esp32-client-1";
+const char* mqtt_server = "****";
+const int mqtt_port = ****;
+const char* mqtt_topic_control = "****";
+const char* mqtt_topic_params = "****";
+const char* mqtt_client_id = "****";
 
 // Konfigurasi HTTP
-const char* serverName = "https://script.google.com/macros/s/AKfycbw6bGLirzGZILpCQjyu-_MshY39oIGlwObH-WjXaufTVqCOAeoB4mb64XIE9u8a9DqO/exec";
+const char* serverName = "https://script.google.com/****";
 
 WiFiClient espClient;
 PubSubClient client(espClient);
